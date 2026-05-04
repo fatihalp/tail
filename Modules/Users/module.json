@@ -1,0 +1,13 @@
+{
+    "name": "Users",
+    "alias": "users",
+    "description": "Headscale Users module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Users\\app\\Providers\\UsersServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}
