@@ -1,0 +1,13 @@
+{
+    "name": "Devices",
+    "alias": "devices",
+    "description": "Headscale Devices (Nodes) module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Devices\\app\\Providers\\DevicesServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}
